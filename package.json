@@ -1,0 +1,14 @@
+{
+  "name": "pnpm-test",
+  "scripts": {
+    "postinstall": "node postinstall.mjs"
+  },
+  "dependencies": {
+    "@lavamoat/preinstall-always-fail": "*"
+  },
+  "pnpm": {
+    "onlyBuiltDependencies": [
+      "@lavamoat/preinstall-always-fail"
+    ]
+  }
+}
